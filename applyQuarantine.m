@@ -15,7 +15,7 @@ function quarantined = applyQuarantine(agents, quarantined, quarantineProb)
 %   enforced in runSimulation). Agents are released automatically once
 %   they recover.
 %
-%   Optional third mitigation strategy for Key Component 4.
+
 
 if quarantineProb < 0 || quarantineProb > 1
     error('Quarantine probability must be between 0 and 1.');
