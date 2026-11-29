@@ -1,0 +1,5 @@
+Scenario,PeakInfections,PeakDay,TotalInfected,AttackRate_Percent,PeakReduction_Percent,TotalReduction_Percent
+No Mitigation,50,28,157,78.5,0,0
+Vaccination Only,20,12,51,25.5,60,67.515923566879
+Social Distancing Only,12,11,13,6.5,76,91.7197452229299
+Combined Strategies,10,13,14,7,80,91.0828025477707
